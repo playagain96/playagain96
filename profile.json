@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "login": "playagain96",
+  "seed": "#2B3145",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "buttons"
+  ],
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "",
+    "subtitle": "I'm currently learning code! I like modding stuff. For now, i contribute as much as i can!",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Poland"
+      },
+      {
+        "icon": "code",
+        "label": "Python"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "school",
+        "label": "Learning Code"
+      },
+      {
+        "icon": "palette",
+        "label": "In love with Material Design"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Languages",
+    "groups": [
+      {
+        "title": "Learning",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Future",
+        "items": [
+          {
+            "icon": "code",
+            "label": "C#"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "BunnyTorusFont",
+      "neofetch_ascii",
+      "BetterVencordWeb"
+    ],
+    "overrides": {
+      "BetterVencordWeb": {
+        "icon": "brand:vencord"
+      },
+      "BunnyTorusFont": {
+        "icon": "brand:discord"
+      },
+      "neofetch_ascii": {
+        "icon": "terminal_2"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/772833514030497813"
+      },
+      {
+        "icon": "brand:deviantart",
+        "url": "https://www.deviantart.com/playagain96"
+      },
+      {
+        "icon": "brand:reddit",
+        "url": "https://www.reddit.com/u/playagain96"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/playagain96"
+      },
+      {
+        "icon": "brand:steam",
+        "url": "https://steamcommunity.com/profiles/76561199471411400/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "filled"
+      }
+    ],
+    "card": false
+  }
+}
