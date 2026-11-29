@@ -1,0 +1,194 @@
+{
+ "key": "54a6534e",
+ "stars": 0,
+ "contributions": 80,
+ "repos": 10,
+ "followers": 1,
+ "languages": [],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 4
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "playagain96",
+   "url": "https://github.com/playagain96/playagain96",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "catppuccin-wallpapers",
+   "url": "https://github.com/playagain96/catppuccin-wallpapers",
+   "text": "🖼️ Wallpapers to match your Catppuccin setups!",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "MaCursor",
+   "url": "https://github.com/playagain96/MaCursor",
+   "text": "Cursor Control for macOS",
+   "fork": true,
+   "stars": 0,
+   "language": "Swift",
+   "topics": []
+  },
+  {
+   "name": "moonleaf",
+   "url": "https://github.com/playagain96/moonleaf",
+   "text": "The Wallpaper Manager for macOS",
+   "fork": true,
+   "stars": 0,
+   "language": "Swift",
+   "topics": []
+  },
+  {
+   "name": "UndeadWallpaper",
+   "url": "https://github.com/playagain96/UndeadWallpaper",
+   "text": "Turn any video on your phone into a seamless live wallpaper. 100% Free & FOSS. No bullshit",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "BetterVencordWebPatchset",
+   "url": "https://github.com/playagain96/BetterVencordWebPatchset",
+   "text": "The cutest Discord client mod with BD plugins - In your browser!",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "neofetch_ascii",
+   "url": "https://github.com/playagain96/neofetch_ascii",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "BetterVencordWeb",
+   "url": "https://github.com/playagain96/BetterVencordWeb",
+   "text": "The cutest Discord client mod now in your browser + BD plugin support",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "BunnyDiscordPlus",
+   "url": "https://github.com/playagain96/BunnyDiscordPlus",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "BunnyTorusFont",
+   "url": "https://github.com/playagain96/BunnyTorusFont",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
